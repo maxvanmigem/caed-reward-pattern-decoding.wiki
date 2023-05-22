@@ -3,35 +3,31 @@ Welcome to the case-studies-mvpa wiki!
 # Meeting 12/05/2023
 
 ## Notes
-1. Hypothese vaststellen
+1. Devise hypothesis
  
-2. taken verdelen
+2. Task allocation
 
-bet only vs information seeking
-Baseline vs scale
 
 ## To Do's
-*Papers reward processing
+*Read Papers reward processing
 
-*Verder tutorial doen
+*Github tutuorials
 
-*Meeting met prof regelen
-
-*Github uitwerken
+*Nilearn tutuorials
 
 
 
 # Meeting 22/05/2023
 
 ## Notes
-1. Hypothese: Can we we distinguish baseline reward trials from high reward trials from pattern decoding of ventral striatum activity?
+1. Hypothis: Can we we distinguish baseline reward trials from high reward trials from pattern decoding of ventral striatum activity?
 
 ## Todo's
-*paper by jiang et al 2014 lezen en intro starten
+*paper by jiang et al 2014 read and start reading intro 
 
-*Intializeren eerste code files op github
+*Intializefirst code files on github
 
-*Github uitwerken
+*Github tutuorials
 
-*Verder tutorial doen
+*Nilearn tutuorials
 
