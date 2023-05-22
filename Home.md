@@ -9,9 +9,7 @@ Welcome to the case-studies-mvpa wiki!
 bet only vs information seeking
 Baseline vs scale
 
-** To Do's
-
-*CSOED
+# To Do's
 
 *Papers reward processing
 
@@ -21,4 +19,19 @@ Baseline vs scale
 
 *Github uitwerken
 
+
+
+## Meeting 22/05/2023
+
+1. Hypothese: Can we we distinguish baseline reward trials from high reward trials from pattern decoding of ventral striatum activity?
+
+# Todo's
+
+*paper by jiang et al 2014 lezen en intro starten
+
+*Intializeren eerste code files op github
+
+*Github uitwerken
+
+*Verder tutorial doen
 
