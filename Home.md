@@ -37,19 +37,19 @@ Welcome to the case-studies-mvpa wiki!
 ## Notes
 ** Questions:
 
-*Where can we find the behavioural labels of the preprocessed data (metadata)?
+* Where can we find the behavioural labels of the preprocessed data (metadata)?
 
-*How do we find the regions of interests and spatial masks?
+* How do we find the regions of interests and spatial masks?
 
 
 ## Todo's
-*write intro 
+* write intro 
 
-*Figure out how to plot data
+* Figure out how to plot data
 
-*Get a grip on the data structure
+* Get a grip on the data structure
 
-*Find out if the behavioural data is linked to the preprocessed data
+* Find out if the behavioural data is linked to the preprocessed data
 
 * Find out what a mask is and how to work with ROI
 
