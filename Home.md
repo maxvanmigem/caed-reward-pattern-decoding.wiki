@@ -9,11 +9,11 @@ Welcome to the case-studies-mvpa wiki!
 
 
 ## To Do's
-*Read Papers reward processing
+* Read Papers reward processing
 
-*Github tutuorials
+* Github tutuorials
 
-*Nilearn tutuorials
+* Nilearn tutuorials
 
 
 
@@ -23,13 +23,13 @@ Welcome to the case-studies-mvpa wiki!
 1. Hypothis: Can we we distinguish baseline reward trials from high reward trials from pattern decoding of ventral striatum activity?
 
 ## Todo's
-*paper by jiang et al 2014 read and start reading intro 
+* paper by jiang et al 2014 read and start reading intro 
 
-*Intializefirst code files on github
+* Intializefirst code files on github
 
-*Github tutuorials
+* Github tutuorials
 
-*Nilearn tutuorials
+* Nilearn tutuorials
 
 
 # Meeting 26/05/2023
