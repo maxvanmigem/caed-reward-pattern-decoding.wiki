@@ -51,5 +51,16 @@ Welcome to the case-studies-mvpa wiki!
 
 * Find out if the behavioural data is linked to the preprocessed data
 
-* Find out what a mask is and how to work with ROI
+# Meeting 29/05/2023
+
+## Notes
+* The hypothesis was not testable
+
+* We are developing a new one now
+
+* Something like: Can we distinguish different levels of expected reward magnitude from pattern decoding of ventral striatum activity?
+
+
+## Todo's
+*
 
