@@ -64,3 +64,10 @@ Welcome to the case-studies-mvpa wiki!
 ## Todo's
 *
 
+
+# Meeting 31/05/2023
+
+## Notes
+* Meeting with prof Marinazzo
+
+* 
