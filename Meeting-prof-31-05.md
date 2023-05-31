@@ -14,7 +14,7 @@ Coordinates in the brain
 
 Slices already embedded in 3D, use processed data.
 
-**3. Ventral striatum, how to extract this ROI? **
+**3. Ventral striatum, how to extract this ROI?**
 
 Anatomical mask, overlap it to the brain mask of the study
 If data is normalized to MNI space, you can take any atlas
@@ -38,7 +38,7 @@ Nilearn examples
 Timing for the images. Select only type of event for your epochs, but let the data as a whole (no time selection, event selection)
 Report from TR to seconds 
 
-**6. Train data? **
+**6. Train data?**
 Depending on data-set, program, ...
 Motivate best choice 
 -> Cross-validation in nilearn
