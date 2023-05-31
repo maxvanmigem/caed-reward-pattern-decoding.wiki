@@ -1,47 +1,47 @@
-1. Finding behavioral data with fMRI data set
+**1. Finding behavioral data with fMRI data set**
 
-_TR: time index, certain amount of slices_
-_Marker usually is in terms of the TR: event folder, but in our dataset in terms of onset (seconds). _
-_3D images with 4th dimension time: one 3D brain image each 1500ms (TR)_
+TR: time index, certain amount of slices
+Marker usually is in terms of the TR: event folder, but in our dataset in terms of onset (seconds). 
+3D images with 4th dimension time: one 3D brain image each 1500ms (TR)
 
-2. Selection of these slices?
+**2. Selection of these slices?**
 
-_Slices are different slices of the brain, usually: whole brain_
+Slices are different slices of the brain, usually: whole brain
 
-_Motivated choice, but not randomly select _
+Motivated choice, but not randomly select 
 
-_Coordinates in the brain_
+Coordinates in the brain
 
-_Slices already embedded in 3D, use processed data._
+Slices already embedded in 3D, use processed data.
 
-3. Ventral striatum, how to extract this ROI? 
+**3. Ventral striatum, how to extract this ROI? **
 
-_Anatomical mask, overlap it to the brain mask of the study_
-_If data is normalized to MNI space, you can take any atlas_
+Anatomical mask, overlap it to the brain mask of the study
+If data is normalized to MNI space, you can take any atlas
 
-_Based on size of the voxels._
-_MVPA usually on whole brain, if only to one region: apply mask._
+Based on size of the voxels.
+MVPA usually on whole brain, if only to one region: apply mask.
 
-_Striatum mask:_
-_https://neurovault.org/images/65086/_
+Striatum mask:
+https://neurovault.org/images/65086/
 
-_https://nilearn.github.io/dev/modules/generated/nilearn.masking.apply_mask.html_
+https://nilearn.github.io/dev/modules/generated/nilearn.masking.apply_mask.html
 
-4. Reporting MVPA
+**4. Reporting MVPA**
 
-_Report p-values? Need to describe analysis, reported results depend on this analysis. _
-_Report probability given a certain hypothesis_
-_Nilearn examples _
+Report p-values? Need to describe analysis, reported results depend on this analysis. 
+Report probability given a certain hypothesis
+Nilearn examples 
 
-5. Timings
+**5. Timings**
 
-_Timing for the images. Select only type of event for your epochs, but let the data as a whole (no time selection, event selection)_
-_Report from TR to seconds _
+Timing for the images. Select only type of event for your epochs, but let the data as a whole (no time selection, event selection)
+Report from TR to seconds 
 
-6. Train data? 
-_Depending on data-set, program, _
-_Motivate best choice _
-_-> Cross-validation in nilearn_
+**6. Train data? **
+Depending on data-set, program, ...
+Motivate best choice 
+-> Cross-validation in nilearn
 
 
 Decoding MVPA: https://nilearn.github.io/stable/decoding/index.html
